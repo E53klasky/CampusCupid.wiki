@@ -33,3 +33,8 @@ Swagger UI Integration: For API documentation and testing of endpoints.
 AI/ML Feature Development:
 Generating Responses in Conversations:
 Initial planning for AI/ML models to generate responses in real-time conversations.
+
+
+https://github.com/achintya-7/DatingApp
+https://mui.com/material-ui/
+https://github.com/HimanshuMohanty-Git24/Tinder-Clone
