@@ -35,6 +35,6 @@ Generating Responses in Conversations:
 Initial planning for AI/ML models to generate responses in real-time conversations.
 
 
-https://github.com/achintya-7/DatingApp
-https://mui.com/material-ui/
-https://github.com/HimanshuMohanty-Git24/Tinder-Clone
+## https://github.com/achintya-7/DatingApp
+## https://mui.com/material-ui/
+## https://github.com/HimanshuMohanty-Git24/Tinder-Clone
