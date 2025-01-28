@@ -1,0 +1,1 @@
+I found an intresting react template I think I we can use it and change it a bit https://demos.creative-tim.com/material-kit-material-ui-v4/?_ga=2.36966499.211150198.1738027616-922689712.1737217174#/
