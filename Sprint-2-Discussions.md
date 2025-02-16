@@ -100,3 +100,6 @@
 ## **Next Steps (Post Sprint 2)**  
 - Move to **Sprint 3: Real-time Chat & Advanced Matching**.  
 - Add **user engagement features** (e.g., Boost profiles, Premium features).  
+
+
+P.S: user location will be auto detected
